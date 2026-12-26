@@ -2,7 +2,7 @@
   <source media="(max-width: 740px) and (prefers-color-scheme: dark)" srcset="./bonsai-mobile-dark.svg">
   <source media="(max-width: 740px)" srcset="./bonsai-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./bonsai-dark.svg">
-  <img src="./bonsai-light.svg" width="100%" alt="Sujal Mishra, Pune to Vellore. Designer who writes code and studies computer science at VIT.">
+  <img src="./bonsai-light.svg" width="100%" alt="Sujal Mishra, Pune to Vellore. Designer who writes code and studies computer science at VIT. A pixel portrait is taped to the bonsai tag.">
 </picture>
 
 <details>
@@ -55,4 +55,4 @@ tell me about the tiny inconvenience you’d happily spend an entire weekend fix
 
 </details>
 
-<img src="./pond.svg" width="100%" alt="A hooded frog in sunglasses hopping across my GitHub contribution heatmap and catching fireflies.">
+<img src="./pond.svg" width="100%" alt="A hooded frog catches fireflies along my GitHub contribution heatmap. A purple heart appears when it reaches me in my matching hoodie.">
