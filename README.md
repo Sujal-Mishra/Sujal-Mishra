@@ -54,3 +54,5 @@ Python for computer vision and code analysis. TypeScript and React for interface
 tell me about the tiny inconvenience you’d happily spend an entire weekend fixing. [find me on LinkedIn](https://www.linkedin.com/in/sujal-mishra-5b549a277/)
 
 </details>
+
+<img src="./pond.svg" width="100%" alt="A hooded frog in sunglasses hopping across my GitHub contribution heatmap and catching fireflies.">
