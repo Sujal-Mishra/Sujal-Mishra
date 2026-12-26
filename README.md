@@ -2,7 +2,7 @@
   <source media="(max-width: 740px) and (prefers-color-scheme: dark)" srcset="./bonsai-mobile-dark.svg">
   <source media="(max-width: 740px)" srcset="./bonsai-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./bonsai-dark.svg">
-  <img src="./bonsai-light.svg" width="100%" alt="Sujal Mishra, Pune to Vellore. Studies computer science at VIT, writes software and shoots concerts.">
+  <img src="./bonsai-light.svg" width="100%" alt="Sujal Mishra, Pune to Vellore. Designer who writes code and studies computer science at VIT.">
 </picture>
 
 <details>
@@ -35,9 +35,9 @@ i’m building a tool that finds the affected Python functions before i run a Po
 </details>
 
 <details>
-<summary>what’s in your camera roll?</summary>
+<summary>what do you design?</summary>
 
-mostly campus events. i’m usually the guy missing from the group photo.
+visual identities, posters and interfaces. the fun part is making the same idea work on a laptop sticker and a 30-foot stage backdrop.
 
 </details>
 
